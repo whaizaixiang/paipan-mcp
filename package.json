@@ -1,0 +1,45 @@
+{
+  "name": "lingji-paipan-mcp",
+  "version": "0.1.4",
+  "description": "知耘排盘 MCP Server：八字排盘 / 六爻占卜 / 农历转换 / AI 深度解读，基于 lingjipaipanjiexi.top 开放 API",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "lingji-paipan-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bazi",
+    "八字",
+    "排盘",
+    "六爻",
+    "liuyao",
+    "农历",
+    "lunar",
+    "paipan",
+    "divination",
+    "命理"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
