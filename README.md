@@ -8,6 +8,19 @@
 
 将 [知耘排盘](https://lingjipaipanjiexi.top) 的排盘能力发布为 MCP（Model Context Protocol）工具，任何支持 MCP 的 AI 客户端（Claude Desktop、Cursor、各类 Agent）均可直接调用。
 
+## 技能（Skill）安装（免 MCP 配置）
+
+不想配置 MCP？本仓库还提供 **DSH 技能**：`skill/bazi-paipan/SKILL.md`，安装即触发、免配置。
+
+**安装方法**：把 `bazi-paipan` 文件夹复制到你的技能目录：
+
+| 生效范围 | 放置路径 |
+|----------|----------|
+| 当前项目 | `<项目根>/.dsh/skills/bazi-paipan/` |
+| 当前用户所有项目 | `~/.dsh/skills/bazi-paipan/` |
+
+技能支持 DSH 自动发现（启动时扫描），对话提到命理话题自动加载使用，无需任何 MCP 配置。
+
 ## 功能
 
 | 工具 | 说明 | 费用 |
