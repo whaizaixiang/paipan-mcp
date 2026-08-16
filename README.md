@@ -1,5 +1,11 @@
 # 知耘排盘 MCP Server
 
+[![npm version](https://img.shields.io/npm/v/lingji-paipan-mcp.svg)](https://www.npmjs.com/package/lingji-paipan-mcp)
+[![npm downloads](https://img.shields.io/npm/dm/lingji-paipan-mcp.svg)](https://www.npmjs.com/package/lingji-paipan-mcp)
+[![npm downloads total](https://img.shields.io/npm/dt/lingji-paipan-mcp.svg)](https://www.npmjs.com/package/lingji-paipan-mcp)
+[![License](https://img.shields.io/npm/l/lingji-paipan-mcp.svg)](https://github.com/whaizaixiang/paipan-mcp/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-whaizaixiang%2Fpaipan--mcp-181717?logo=github)](https://github.com/whaizaixiang/paipan-mcp)
+
 将 [知耘排盘](https://lingjipaipanjiexi.top) 的排盘能力发布为 MCP（Model Context Protocol）工具，任何支持 MCP 的 AI 客户端（Claude Desktop、Cursor、各类 Agent）均可直接调用。
 
 ## 功能
