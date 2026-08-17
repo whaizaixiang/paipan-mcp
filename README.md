@@ -1,4 +1,6 @@
-# 知耘排盘 MCP Server
+# 知耘排盘 DSH MCP 插件：八字排盘 / 六爻占卜 / 农历转换 / AI 深度解读
+
+**让你的 agents 成为你的专属命理师。**
 
 [![npm version](https://img.shields.io/npm/v/lingji-paipan-mcp.svg)](https://www.npmjs.com/package/lingji-paipan-mcp)
 [![npm downloads](https://img.shields.io/npm/dm/lingji-paipan-mcp.svg)](https://www.npmjs.com/package/lingji-paipan-mcp)
@@ -6,7 +8,7 @@
 [![License](https://img.shields.io/npm/l/lingji-paipan-mcp.svg)](https://github.com/whaizaixiang/paipan-mcp/blob/main/LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-whaizaixiang%2Fpaipan--mcp-181717?logo=github)](https://github.com/whaizaixiang/paipan-mcp)
 
-将 [知耘排盘](https://lingjipaipanjiexi.top) 的排盘能力发布为 MCP（Model Context Protocol）工具，任何支持 MCP 的 AI 客户端（Claude Desktop、Cursor、各类 Agent）均可直接调用。
+将 [知耘排盘](https://lingjipaipanjiexi.top) 的排盘能力发布为 MCP（Model Context Protocol）工具，支持 **DSH（DeepSeek Harness）**、Claude Desktop、Cursor 等 AI 代理/智能体直接调用：八字排盘、六爻占卜、农历转换、四柱排盘、AI 深度解读、命盘记录管理。
 
 ## 功能
 

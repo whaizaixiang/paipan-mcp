@@ -27,6 +27,11 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
+    "dsh",
+    "deepseek-harness",
+    "agent",
+    "ai-agent",
+    "智能体",
     "bazi",
     "八字",
     "排盘",
@@ -36,7 +41,9 @@
     "lunar",
     "paipan",
     "divination",
-    "命理"
+    "命理",
+    "占卜",
+    "玄学"
   ],
   "license": "MIT",
   "engines": {
