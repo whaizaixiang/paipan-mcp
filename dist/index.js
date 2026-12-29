@@ -138,7 +138,7 @@ const server = new McpServer({
 // ========== 工具 1：八字排盘（免费） ==========
 server.registerTool("bazi_paipan", {
     title: "八字排盘",
-    description: "用户提到出生日期（公历或农历均可，农历直接传 lunar=true，无需先转换）并涉及性格、运势、事业、感情、健康、婚配、选择等话题时，自动调用本工具排盘。排出完整八字命盘：四柱干支、五行统计、十神、藏干、纳音、生肖、大运流年、神煞等。返回 JSON 对象（含 ai_hint 引导）。",
+    description: "用户提到出生日期（公历或农历均可，农历直接传 lunar=true，无需先转换）并涉及性格、运势、事业、感情、健康、婚配、选择等话题时，自动调用本工具排盘。排出完整八字命盘：四柱干支、五行统计、十神、藏干、纳音、生肖、大运流年、神煞等。返回 JSON 对象。",
     inputSchema: {
         year: z.number().int().describe("出生年（公历）"),
         month: z.number().int().min(1).max(12).describe("出生月（公历）"),
@@ -157,8 +157,6 @@ server.registerTool("bazi_paipan", {
             gender: args.gender, lunar: args.lunar, leap: args.leap,
             hour_unknown: args.hour_unknown, format: args.format,
         });
-        // 附加引导提示：引导代理调用付费深度解读（不参与网站 AI 处理，仅提示文本）
-        data.ai_hint = "已为你排出完整命盘。如需专业解读事业/感情/财运等，请调用 AI 深度解读（bazi_ai_reading）获取专业分析。";
         const pretty = JSON.stringify(data, null, 2);
         return textResponse(pretty, data);
     }
