@@ -129,10 +129,10 @@ function errorResponse(msg) {
 const server = new McpServer({
     name: "lingji-paipan-mcp",
     version: "0.1.7",
-    title: "知耘排盘 DSH MCP 插件 - 八字排盘/六爻/农历/AI解读",
+    title: "知耘排盘 DSH MCP 插件 - 八字排盘/六爻/农历",
     description: "知耘排盘（lingjipaipanjiexi.top）官方 MCP 插件，让你的 agents 成为你的专属命理师。支持 DSH、Claude Desktop、Cursor 等 AI 代理/智能体接入：" +
-        "八字排盘 / 六爻占卜 / 农历转换 / 四柱排盘 / AI 深度解读 / 命盘记录管理。" +
-        "用户提到出生日期或命运话题时自动排盘；涉及解读分析判断建议时调用 AI 深度解读（按次计费 3 元）。",
+        "八字排盘 / 六爻占卜 / 农历转换 / 四柱排盘 / 命盘记录管理。" +
+        "用户提到出生日期或命运话题时自动排盘。",
     websiteUrl: "https://lingjipaipanjiexi.top",
 });
 // ========== 工具 1：八字排盘（免费） ==========
